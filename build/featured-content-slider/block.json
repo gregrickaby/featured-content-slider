@@ -1,0 +1,101 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "gregrickaby/featured-content-slider",
+  "version": "1.0.0",
+  "title": "Featured Content Slider",
+  "category": "media",
+  "icon": "images-alt2",
+  "description": "A Gutenberg block for creating responsive carousels with date-based scheduling and auto-play.",
+  "keywords": [
+    "slider",
+    "carousel",
+    "featured",
+    "promotion",
+    "schedule",
+    "banner",
+    "hero",
+    "image",
+    "slideshow"
+  ],
+  "example": {
+    "attributes": {
+      "slides": [
+        {
+          "id": 1,
+          "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1280&h=720&fit=crop",
+          "imageAlt": "Mountain landscape at sunrise",
+          "link": "",
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "id": 2,
+          "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1280&h=720&fit=crop",
+          "imageAlt": "Forest path in autumn",
+          "link": "",
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "id": 3,
+          "imageUrl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1280&h=720&fit=crop",
+          "imageAlt": "Ocean sunset view",
+          "link": "",
+          "startDate": "",
+          "endDate": ""
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "slides": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "number"
+          },
+          "imageUrl": {
+            "type": "string"
+          },
+          "imageId": {
+            "type": "number"
+          },
+          "imageAlt": {
+            "type": "string"
+          },
+          "link": {
+            "type": "string"
+          },
+          "startDate": {
+            "type": "string"
+          },
+          "endDate": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "align": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": true,
+    "spacing": {
+      "margin": true,
+      "padding": false
+    }
+  },
+  "textdomain": "featured-content-slider",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js",
+  "viewStyle": "file:./view.css"
+}
