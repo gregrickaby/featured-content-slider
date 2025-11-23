@@ -25,16 +25,16 @@ Then activate the plugin through the **Plugins** menu in WordPress.
 
 ## Features
 
-✅ **Carousel** - Powered by Swiper.js with smooth animations
-✅ **Image Upload** - WordPress Media Library integration
-✅ **Optional Links** - Make slides clickable with custom URLs
-✅ **Smart Scheduling** - Set start and end dates for each slide
-✅ **Auto-Play** - Slides advance automatically every 5 seconds
-✅ **Manual Controls** - Previous/Next buttons and pagination dots
-✅ **Pause on Hover** - User-friendly interaction
-✅ **Fully Responsive** - Works perfectly on all devices
-✅ **Touch Support** - Swipe gestures on mobile and tablets
-✅ **SEO Friendly** - Server-side rendering for better performance
+- ✅ **Carousel** - Powered by Swiper.js with smooth animations
+- ✅ **Image Upload** - WordPress Media Library integration
+- ✅ **Optional Links** - Make slides clickable with custom URLs
+- ✅ **Smart Scheduling** - Set start and end dates for each slide
+- ✅ **Auto-Play** - Slides advance automatically every 5 seconds
+- ✅ **Manual Controls** - Previous/Next buttons and pagination dots
+- ✅ **Pause on Hover** - User-friendly interaction
+- ✅ **Fully Responsive** - Works perfectly on all devices
+- ✅ **Touch Support** - Swipe gestures on mobile and tablets
+- ✅ **SEO Friendly** - Server-side rendering for better performance
 
 ## Development Setup
 
